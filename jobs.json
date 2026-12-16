@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-15 22:26",
- "count": 16,
+ "updated": "2026-12-16 11:32",
+ "count": 23,
  "jobs": [
+  {
+   "company": "Qualcomm 高通",
+   "title": "Software Engineer (Multi-Agent AI Platform)",
+   "type": "正職",
+   "location": "新竹",
+   "salaryMin": 185,
+   "salaryText": "未公布；levels.fyi 高通台灣 Engineer 級約 NT$1,848,667",
+   "salaryVerified": false,
+   "experience": "學士＋2 年，或碩士（碩士沒寫年數）；要做過 production agentic AI 系統",
+   "deadline": "未寫（12/09 刊登）",
+   "url": "https://careers.qualcomm.com/careers/job/446722578843",
+   "source": "LinkedIn→高通官網",
+   "grade": "⭐⭐",
+   "foundDate": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "id": "qualcomm-3100044"
+  },
   {
    "company": "聯發科 MediaTek",
    "title": "Full Stack AI Audit Application Engineer",
@@ -32,7 +49,7 @@
    "source": "瑞昱官網",
    "grade": "⭐⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "id": "realtek-1635"
   },
   {
@@ -49,8 +66,127 @@
    "source": "台積官網",
    "grade": "⭐⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "id": "tsmc-16026"
+  },
+  {
+   "company": "Amazon (AWS)",
+   "title": "Associate Solutions Architect, APJ ECT SA (Taiwan Tech)",
+   "type": "正職",
+   "location": "台北",
+   "salaryMin": 226,
+   "salaryText": "未公布；levels.fyi Amazon 台灣 Solution Architect L4 平均 NT$2,265,524（2025-06 資料）",
+   "salaryVerified": false,
+   "experience": "沒寫年資，寫明歡迎剛起步的人；會一種程式語言、中文流利",
+   "deadline": "未寫（12/02 刊登）",
+   "url": "https://www.amazon.jobs/en/jobs/10615628/associate-solutions-architect-apj-ect-sa-taiwan-tech",
+   "source": "LinkedIn→Amazon 官網",
+   "grade": "⭐",
+   "foundDate": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "id": "amazon-10615628"
+  },
+  {
+   "company": "Cadence 益華",
+   "title": "Software Engineer II - 2027 RDSS",
+   "type": "正職",
+   "location": "新竹",
+   "salaryMin": 172,
+   "salaryText": "未公布；levels.fyi Cadence 台灣 Software Engineer II 平均 NT$1,720,295",
+   "salaryVerified": false,
+   "experience": "沒寫年資；資工背景（計算幾何、圖演算法加分），不要求 EDA 背景",
+   "deadline": "未寫（約 12/10 刊登）",
+   "url": "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/HSINCHU/Software-Engineer-II---2027-RDSS_R57519",
+   "source": "LinkedIn→Cadence 官網",
+   "grade": "⭐",
+   "foundDate": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "id": "cadence-r57519"
+  },
+  {
+   "company": "Sea (Sea Corporate Lab)",
+   "title": "AI Engineer",
+   "type": "正職",
+   "location": "新加坡",
+   "salaryMin": 243,
+   "salaryText": "未公布；參考同集團 Shopee 新加坡 Software Engineer 級平均 S$95,554（約 243 萬，S$1=25.46，12/16）；Sea 新加坡 SWE 全職級中位數 S$107,343",
+   "salaryVerified": false,
+   "experience": "Entry Level；學士以上、沒寫年資；實習做過 LLM 應用加分",
+   "deadline": "未寫",
+   "url": "https://career.sea.com/position/J02160976",
+   "source": "LinkedIn→Sea 官網",
+   "grade": "⭐",
+   "foundDate": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "id": "sea-j02160976"
+  },
+  {
+   "company": "Shopee",
+   "title": "Algorithm Engineer (Multimodal AI & Trust Intelligence) (2027 Graduate)",
+   "type": "正職",
+   "location": "新加坡",
+   "salaryMin": 243,
+   "salaryText": "未公布；levels.fyi Shopee 新加坡 Software Engineer 級平均 S$95,554（約 243 萬，S$1=25.46，12/16）",
+   "salaryVerified": false,
+   "experience": "2027 應屆；學士以上；Python、PyTorch，視覺／多模態／VLM 擇一",
+   "deadline": "未寫",
+   "url": "https://careers.shopee.sg/job-detail/J02169839/1",
+   "source": "LinkedIn→Shopee 官網",
+   "grade": "⭐",
+   "foundDate": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "id": "shopee-j02169839"
+  },
+  {
+   "company": "Shopee",
+   "title": "Site Reliability Engineer, Data Infrastructure (2027 Graduate)",
+   "type": "正職",
+   "location": "新加坡",
+   "salaryMin": 243,
+   "salaryText": "未公布；levels.fyi Shopee 新加坡 Software Engineer 級平均 S$95,554（約 243 萬，S$1=25.46，12/16）",
+   "salaryVerified": false,
+   "experience": "2027 應屆；學士以上；Linux、Shell/Python",
+   "deadline": "未寫",
+   "url": "https://careers.shopee.sg/job-detail/J02208003/1",
+   "source": "LinkedIn→Shopee 官網",
+   "grade": "⭐",
+   "foundDate": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "id": "shopee-j02208003"
+  },
+  {
+   "company": "Shopee",
+   "title": "Software Engineer, Agent Harness",
+   "type": "正職",
+   "location": "新加坡",
+   "salaryMin": 243,
+   "salaryText": "未公布；levels.fyi Shopee 新加坡 Software Engineer 級平均 S$95,554（約 243 萬，S$1=25.46，12/16）",
+   "salaryVerified": false,
+   "experience": "1 年以上，但寫明有紮實實習／專案的應屆可考慮",
+   "deadline": "未寫",
+   "url": "https://careers.shopee.sg/job-detail/J02221764/1",
+   "source": "LinkedIn→Shopee 官網",
+   "grade": "⭐",
+   "foundDate": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "id": "shopee-j02221764"
+  },
+  {
+   "company": "華邦電子 Winbond",
+   "title": "(竹北) Flash產品數據工程師",
+   "type": "正職",
+   "location": "竹北",
+   "salaryMin": 143,
+   "salaryText": "未公布；levels.fyi 華邦台灣 SWE 平均 NT$1.43M–1.96M（無職級）",
+   "salaryVerified": false,
+   "experience": "相關經驗不拘；大學；英文中級",
+   "deadline": "未寫",
+   "url": "https://careers.winbond.com/job/x/1371705066/",
+   "source": "LinkedIn→華邦官網",
+   "grade": "⭐",
+   "foundDate": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "id": "winbond-1371705066"
   },
   {
    "company": "聯發科 MediaTek",
@@ -66,7 +202,7 @@
    "source": "聯發科官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "id": "mediatek-mtk120250730001"
   },
   {
@@ -83,7 +219,7 @@
    "source": "聯發科官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "id": "mediatek-mtk120260506014"
   },
   {
@@ -99,7 +235,7 @@
    "source": "瑞昱官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "id": "realtek-1412"
   },
   {
@@ -115,7 +251,7 @@
    "source": "瑞昱官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "id": "realtek-1598"
   },
   {
@@ -132,7 +268,7 @@
    "source": "群暉官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "id": "synology-hq0000084"
   },
   {
@@ -149,7 +285,7 @@
    "source": "台積官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "id": "tsmc-5300"
   },
   {
@@ -166,7 +302,7 @@
    "source": "台積官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "id": "tsmc-5307"
   },
   {
@@ -183,7 +319,7 @@
    "source": "台積官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "id": "tsmc-5308"
   },
   {
@@ -200,7 +336,7 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "id": "winbond-1365565266"
   },
   {
@@ -217,25 +353,8 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "id": "winbond-1366341566"
-  },
-  {
-   "company": "華邦電子 Winbond",
-   "title": "(高雄/台中) AI應用開發工程師",
-   "type": "正職",
-   "location": "高雄／台中",
-   "salaryMin": 143,
-   "salaryText": "未公布；levels.fyi 華邦台灣 SWE 平均 NT$1.43M–1.96M（無職級）",
-   "salaryVerified": false,
-   "experience": "相關經驗欄空白；碩士",
-   "deadline": "未寫",
-   "url": "https://careers.winbond.com/job/x/1366561766/",
-   "source": "華邦官網",
-   "grade": "⭐",
-   "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-15",
-   "id": "winbond-1366561766"
   },
   {
    "company": "華邦電子 Winbond",
@@ -251,7 +370,7 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "id": "winbond-1366774466"
   },
   {
@@ -268,13 +387,13 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "id": "winbond-1367416566"
   }
  ],
  "scan": {
-  "date": "2026-12-15",
-  "time": "22:21",
-  "newCount": 16
+  "date": "2026-12-16",
+  "time": "11:32",
+  "newCount": 8
  }
 }
