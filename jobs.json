@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-16 11:32",
- "count": 23,
+ "updated": "2026-12-17 10:53",
+ "count": 27,
  "jobs": [
+  {
+   "company": "優式資本 UC Capital",
+   "title": "AI 軟體開發工程師",
+   "type": "正職",
+   "location": "台北",
+   "salaryMin": 120,
+   "salaryText": "年薪 120–360 萬（官網公布）",
+   "salaryVerified": true,
+   "experience": "沒寫年資；扎實軟體工程基礎、至少一項後端語言；ML、Pandas/SQL 加分",
+   "deadline": "未寫",
+   "url": "https://www.uccapital.com.tw/zh/experienceddetail?id=803",
+   "source": "Yourator→優式官網",
+   "grade": "⭐⭐",
+   "foundDate": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "id": "uccapital-803"
+  },
   {
    "company": "Qualcomm 高通",
    "title": "Software Engineer (Multi-Agent AI Platform)",
@@ -70,6 +87,57 @@
    "id": "tsmc-16026"
   },
   {
+   "company": "優式資本 UC Capital",
+   "title": "軟體工程師",
+   "type": "正職",
+   "location": "台北",
+   "salaryMin": 120,
+   "salaryText": "年薪 120–360 萬（官網公布）",
+   "salaryVerified": true,
+   "experience": "沒寫年數，但寫「具備軟體開發經驗」；精通 1 種、用過至少 3 種程式語言；不需金融背景",
+   "deadline": "未寫",
+   "url": "https://www.uccapital.com.tw/zh/experienceddetail?id=280",
+   "source": "Yourator→優式官網",
+   "grade": "⭐",
+   "foundDate": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "id": "uccapital-280"
+  },
+  {
+   "company": "優式資本 UC Capital",
+   "title": "量化資料分析師（Yourator 上叫資料科學家）",
+   "type": "正職",
+   "location": "台北",
+   "salaryMin": 140,
+   "salaryText": "年薪 140–220 萬（官網公布）",
+   "salaryVerified": true,
+   "experience": "沒寫年資；回測、因子研究、資料流程自動化或監控經驗加分",
+   "deadline": "未寫",
+   "url": "https://www.uccapital.com.tw/zh/experienceddetail?id=496",
+   "source": "Yourator→優式官網",
+   "grade": "⭐",
+   "foundDate": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "id": "uccapital-496"
+  },
+  {
+   "company": "AIFT（Vulcan）",
+   "title": "Machine Learning Engineer, Vulcan",
+   "type": "正職",
+   "location": "台北（每週 2 天遠端）",
+   "salaryMin": 130,
+   "salaryText": "年薪 130–180 萬（Yourator 公布）",
+   "salaryVerified": true,
+   "experience": "沒寫年數，但要實際訓練過分類器、微調過 transformer；學士或碩士；PyTorch／Hugging Face",
+   "deadline": "未寫（2025/09 刊登，常態缺）",
+   "url": "https://job-boards.greenhouse.io/aift/jobs/5652688004",
+   "source": "Yourator→AIFT 官網",
+   "grade": "⭐",
+   "foundDate": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "id": "aift-5652688004"
+  },
+  {
    "company": "Amazon (AWS)",
    "title": "Associate Solutions Architect, APJ ECT SA (Taiwan Tech)",
    "type": "正職",
@@ -83,7 +151,7 @@
    "source": "LinkedIn→Amazon 官網",
    "grade": "⭐",
    "foundDate": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "id": "amazon-10615628"
   },
   {
@@ -100,7 +168,7 @@
    "source": "LinkedIn→Cadence 官網",
    "grade": "⭐",
    "foundDate": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "id": "cadence-r57519"
   },
   {
@@ -185,7 +253,7 @@
    "source": "LinkedIn→華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "id": "winbond-1371705066"
   },
   {
@@ -202,7 +270,7 @@
    "source": "聯發科官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "id": "mediatek-mtk120250730001"
   },
   {
@@ -219,7 +287,7 @@
    "source": "聯發科官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "id": "mediatek-mtk120260506014"
   },
   {
@@ -235,7 +303,7 @@
    "source": "瑞昱官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "id": "realtek-1412"
   },
   {
@@ -251,7 +319,7 @@
    "source": "瑞昱官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "id": "realtek-1598"
   },
   {
@@ -268,7 +336,7 @@
    "source": "群暉官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "id": "synology-hq0000084"
   },
   {
@@ -285,7 +353,7 @@
    "source": "台積官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "id": "tsmc-5300"
   },
   {
@@ -302,7 +370,7 @@
    "source": "台積官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "id": "tsmc-5307"
   },
   {
@@ -319,7 +387,7 @@
    "source": "台積官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "id": "tsmc-5308"
   },
   {
@@ -336,7 +404,7 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "id": "winbond-1365565266"
   },
   {
@@ -353,7 +421,7 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "id": "winbond-1366341566"
   },
   {
@@ -370,7 +438,7 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "id": "winbond-1366774466"
   },
   {
@@ -387,13 +455,13 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "id": "winbond-1367416566"
   }
  ],
  "scan": {
-  "date": "2026-12-16",
-  "time": "11:32",
-  "newCount": 8
+  "date": "2026-12-17",
+  "time": "10:58",
+  "newCount": 4
  }
 }
