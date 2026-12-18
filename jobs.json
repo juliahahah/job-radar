@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-17 10:53",
- "count": 27,
+ "updated": "2026-12-18 09:56",
+ "count": 34,
  "jobs": [
+  {
+   "company": "micro1",
+   "title": "Junior Machine Learning Engineer（AI 訓練專案）",
+   "type": "遠端約聘",
+   "location": "全球遠端（官網適用國家含台灣、西班牙）",
+   "salaryMin": 397,
+   "salaryText": "US$60–120/hr（按通過的任務計酬），約每週 15 小時；換算 US$1=NT$33.09（12/18）",
+   "salaryVerified": true,
+   "experience": "資工／ML 相關學士以上；要有 ML 專業或研究經驗、會用 Python＋coding agent；沒寫年數（職稱 Junior）",
+   "deadline": "滾動（12/11 前後刊登）",
+   "url": "https://jobs.micro1.ai/post/7fc07dfa-1d0e-4795-b8b2-805d3d41a48a",
+   "source": "micro1 官網職缺 API",
+   "grade": "⭐⭐",
+   "foundDate": "2026-12-18",
+   "lastSeen": "2026-12-18",
+   "id": "micro1-7fc07dfa"
+  },
   {
    "company": "優式資本 UC Capital",
    "title": "AI 軟體開發工程師",
@@ -87,6 +104,125 @@
    "id": "tsmc-16026"
   },
   {
+   "company": "Alignerr（Labelbox）",
+   "title": "Technical Project Builder – AI-Assisted Development",
+   "type": "遠端約聘",
+   "location": "遠端（官網沒列可用國家）",
+   "salaryMin": 397,
+   "salaryText": "US$60–100/hr，時間彈性、每週付款；換算 US$1=NT$33.09（12/18）",
+   "salaryVerified": true,
+   "experience": "沒寫年數；要有自己在做的大型 GitHub 專案（不能是教學或作業）、熟 terminal 與 Git",
+   "deadline": "滾動（12/11 刊登）",
+   "url": "https://www.alignerr.com/jobs/3dbb99f3-9dfa-4027-a214-39fedaf19ba2",
+   "source": "Alignerr 官網職缺頁",
+   "grade": "⭐",
+   "foundDate": "2026-12-18",
+   "lastSeen": "2026-12-18",
+   "id": "alignerr-3dbb99f3"
+  },
+  {
+   "company": "Mercor",
+   "title": "Machine Learning Expert（人才庫）",
+   "type": "遠端約聘",
+   "location": "遠端（沒設國家限制）",
+   "salaryMin": 463,
+   "salaryText": "US$70–120/hr（依專案）；換算 US$1=NT$33.09（12/18）",
+   "salaryVerified": true,
+   "experience": "要有訓練、評測或部署 ML 系統的實務經驗；沒寫年數",
+   "deadline": "滾動（人才庫）",
+   "url": "https://work.mercor.com/jobs/list_AAABoKMjIsiYWQM6KQFCtp1w",
+   "source": "Mercor 官網職缺清單",
+   "grade": "⭐",
+   "foundDate": "2026-12-18",
+   "lastSeen": "2026-12-18",
+   "id": "mercor-aaabokmjisiywqm6kqfctp1w"
+  },
+  {
+   "company": "Mercor",
+   "title": "Software Engineering Expert（人才庫）",
+   "type": "遠端約聘",
+   "location": "遠端（沒設國家限制）",
+   "salaryMin": 463,
+   "salaryText": "US$70–150/hr（依專案）；換算 US$1=NT$33.09（12/18）",
+   "salaryVerified": true,
+   "experience": "要有開發並上線軟體的實務經驗；沒寫年數",
+   "deadline": "滾動（人才庫）",
+   "url": "https://work.mercor.com/jobs/list_AAABoKOP6g9ZUjU9LdNBCqS7",
+   "source": "Mercor 官網職缺清單",
+   "grade": "⭐",
+   "foundDate": "2026-12-18",
+   "lastSeen": "2026-12-18",
+   "id": "mercor-aaabokop6g9zuju9ldnbcqs7"
+  },
+  {
+   "company": "micro1",
+   "title": "Simulation Engineer, Physics Calibration & Sim-to-Real Validation",
+   "type": "遠端約聘",
+   "location": "遠端（官網適用國家含台灣、西班牙）",
+   "salaryMin": 199,
+   "salaryText": "US$30–100/hr；換算 US$1=NT$33.09（12/18）",
+   "salaryVerified": true,
+   "experience": "沒寫年數；偏好用過 Isaac Sim／Gazebo／MuJoCo／PyBullet、機器人背景、Python",
+   "deadline": "滾動（11/30 刊登）",
+   "url": "https://jobs.micro1.ai/post/49f8dcd8-ebf2-4608-a9c3-0b63b20e3df5",
+   "source": "micro1 官網職缺 API",
+   "grade": "⭐",
+   "foundDate": "2026-12-18",
+   "lastSeen": "2026-12-18",
+   "id": "micro1-49f8dcd8"
+  },
+  {
+   "company": "micro1",
+   "title": "AI Trainer (SWE)",
+   "type": "遠端約聘",
+   "location": "全球遠端（含台灣、西班牙）",
+   "salaryMin": 397,
+   "salaryText": "US$60–120/hr 等值（按通過的任務計酬），每週 15 小時以上；換算 US$1=NT$33.09（12/18）",
+   "salaryVerified": true,
+   "experience": "要有「有薪」的 AI 訓練／模型評測經驗；Python＋另一種語言",
+   "deadline": "滾動（11/09 刊登）",
+   "url": "https://jobs.micro1.ai/post/5f4dd97e-3976-4203-b1c7-9415a9305a98",
+   "source": "micro1 官網職缺 API",
+   "grade": "⭐",
+   "foundDate": "2026-12-18",
+   "lastSeen": "2026-12-18",
+   "id": "micro1-5f4dd97e"
+  },
+  {
+   "company": "micro1",
+   "title": "Large Codebases and Frameworks (SWE)",
+   "type": "遠端約聘",
+   "location": "全球遠端（含台灣、西班牙）",
+   "salaryMin": 397,
+   "salaryText": "US$60–120/hr，每週 10 小時以上；換算 US$1=NT$33.09（12/18）",
+   "salaryVerified": true,
+   "experience": "0–2 年新手可，但要有公開作品（GitHub、已合併的 PR）",
+   "deadline": "滾動（12/03 刊登）",
+   "url": "https://jobs.micro1.ai/post/bd135bc3-c23e-4498-93f7-ea6d620a6fd8",
+   "source": "micro1 官網職缺 API",
+   "grade": "⭐",
+   "foundDate": "2026-12-18",
+   "lastSeen": "2026-12-18",
+   "id": "micro1-bd135bc3"
+  },
+  {
+   "company": "AIFT（Vulcan）",
+   "title": "Machine Learning Engineer, Vulcan",
+   "type": "正職",
+   "location": "台北（每週 2 天遠端）",
+   "salaryMin": 130,
+   "salaryText": "年薪 130–180 萬（Yourator 公布）",
+   "salaryVerified": true,
+   "experience": "沒寫年數，但要實際訓練過分類器、微調過 transformer；學士或碩士；PyTorch／Hugging Face",
+   "deadline": "未寫（2025/09 刊登，常態缺）",
+   "url": "https://job-boards.greenhouse.io/aift/jobs/5652688004",
+   "source": "Yourator→AIFT 官網",
+   "grade": "⭐",
+   "foundDate": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "id": "aift-5652688004"
+  },
+  {
    "company": "優式資本 UC Capital",
    "title": "軟體工程師",
    "type": "正職",
@@ -119,23 +255,6 @@
    "foundDate": "2026-12-17",
    "lastSeen": "2026-12-17",
    "id": "uccapital-496"
-  },
-  {
-   "company": "AIFT（Vulcan）",
-   "title": "Machine Learning Engineer, Vulcan",
-   "type": "正職",
-   "location": "台北（每週 2 天遠端）",
-   "salaryMin": 130,
-   "salaryText": "年薪 130–180 萬（Yourator 公布）",
-   "salaryVerified": true,
-   "experience": "沒寫年數，但要實際訓練過分類器、微調過 transformer；學士或碩士；PyTorch／Hugging Face",
-   "deadline": "未寫（2025/09 刊登，常態缺）",
-   "url": "https://job-boards.greenhouse.io/aift/jobs/5652688004",
-   "source": "Yourator→AIFT 官網",
-   "grade": "⭐",
-   "foundDate": "2026-12-17",
-   "lastSeen": "2026-12-17",
-   "id": "aift-5652688004"
   },
   {
    "company": "Amazon (AWS)",
@@ -270,7 +389,7 @@
    "source": "聯發科官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "id": "mediatek-mtk120250730001"
   },
   {
@@ -287,7 +406,7 @@
    "source": "聯發科官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "id": "mediatek-mtk120260506014"
   },
   {
@@ -303,7 +422,7 @@
    "source": "瑞昱官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "id": "realtek-1412"
   },
   {
@@ -319,7 +438,7 @@
    "source": "瑞昱官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "id": "realtek-1598"
   },
   {
@@ -336,7 +455,7 @@
    "source": "群暉官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "id": "synology-hq0000084"
   },
   {
@@ -353,7 +472,7 @@
    "source": "台積官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "id": "tsmc-5300"
   },
   {
@@ -370,7 +489,7 @@
    "source": "台積官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "id": "tsmc-5307"
   },
   {
@@ -387,7 +506,7 @@
    "source": "台積官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "id": "tsmc-5308"
   },
   {
@@ -404,7 +523,7 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "id": "winbond-1365565266"
   },
   {
@@ -421,7 +540,7 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "id": "winbond-1366341566"
   },
   {
@@ -460,8 +579,8 @@
   }
  ],
  "scan": {
-  "date": "2026-12-17",
-  "time": "10:58",
-  "newCount": 4
+  "date": "2026-12-18",
+  "time": "09:56",
+  "newCount": 7
  }
 }
