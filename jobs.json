@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 09:56",
- "count": 34,
+ "updated": "2026-12-19 11:24",
+ "count": 33,
  "jobs": [
   {
    "company": "micro1",
@@ -18,23 +18,6 @@
    "foundDate": "2026-12-18",
    "lastSeen": "2026-12-18",
    "id": "micro1-7fc07dfa"
-  },
-  {
-   "company": "優式資本 UC Capital",
-   "title": "AI 軟體開發工程師",
-   "type": "正職",
-   "location": "台北",
-   "salaryMin": 120,
-   "salaryText": "年薪 120–360 萬（官網公布）",
-   "salaryVerified": true,
-   "experience": "沒寫年資；扎實軟體工程基礎、至少一項後端語言；ML、Pandas/SQL 加分",
-   "deadline": "未寫",
-   "url": "https://www.uccapital.com.tw/zh/experienceddetail?id=803",
-   "source": "Yourator→優式官網",
-   "grade": "⭐⭐",
-   "foundDate": "2026-12-17",
-   "lastSeen": "2026-12-17",
-   "id": "uccapital-803"
   },
   {
    "company": "Qualcomm 高通",
@@ -102,6 +85,40 @@
    "foundDate": "2026-12-15",
    "lastSeen": "2026-12-16",
    "id": "tsmc-16026"
+  },
+  {
+   "company": "Canonical (Ubuntu)",
+   "title": "Junior Ubuntu Software Engineer",
+   "type": "遠端正職",
+   "location": "全球在家（Home based - Worldwide，每個時區都有缺）",
+   "salaryMin": 150,
+   "salaryText": "未公布（依所在地定薪）；Canonical 台灣在 104 刊的經歷不拘 Python Engineer（汐止）寫年薪 150 萬起，估計",
+   "salaryVerified": false,
+   "experience": "新鮮人或初階工程師；Linux 發行版、打包、除錯工具、CI/CD 自動化加分",
+   "deadline": "常態缺（8/5 更新）",
+   "url": "https://job-boards.greenhouse.io/canonical/jobs/6707669",
+   "source": "Canonical 官方 Greenhouse 職缺 API",
+   "grade": "⭐",
+   "foundDate": "2026-12-19",
+   "lastSeen": "2026-12-19",
+   "id": "canonical-6707669"
+  },
+  {
+   "company": "Canonical (Ubuntu)",
+   "title": "Graduate Software Engineer, Open Source and Linux",
+   "type": "遠端正職",
+   "location": "全球在家（Home based - Worldwide，台灣可）",
+   "salaryMin": 150,
+   "salaryText": "未公布（依所在地定薪）；Canonical 台灣在 104 刊的經歷不拘 Python Engineer（汐止）寫年薪 150 萬起，估計",
+   "salaryVerified": false,
+   "experience": "2026、2027 年畢業生；看重高中與大學成績表現，會問排名",
+   "deadline": "滾動（12/18 更新）",
+   "url": "https://job-boards.greenhouse.io/canonical/jobs/8456286",
+   "source": "Canonical 官方 Greenhouse 職缺 API",
+   "grade": "⭐",
+   "foundDate": "2026-12-19",
+   "lastSeen": "2026-12-19",
+   "id": "canonical-8456286"
   },
   {
    "company": "Alignerr（Labelbox）",
@@ -219,42 +236,8 @@
    "source": "Yourator→AIFT 官網",
    "grade": "⭐",
    "foundDate": "2026-12-17",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-19",
    "id": "aift-5652688004"
-  },
-  {
-   "company": "優式資本 UC Capital",
-   "title": "軟體工程師",
-   "type": "正職",
-   "location": "台北",
-   "salaryMin": 120,
-   "salaryText": "年薪 120–360 萬（官網公布）",
-   "salaryVerified": true,
-   "experience": "沒寫年數，但寫「具備軟體開發經驗」；精通 1 種、用過至少 3 種程式語言；不需金融背景",
-   "deadline": "未寫",
-   "url": "https://www.uccapital.com.tw/zh/experienceddetail?id=280",
-   "source": "Yourator→優式官網",
-   "grade": "⭐",
-   "foundDate": "2026-12-17",
-   "lastSeen": "2026-12-17",
-   "id": "uccapital-280"
-  },
-  {
-   "company": "優式資本 UC Capital",
-   "title": "量化資料分析師（Yourator 上叫資料科學家）",
-   "type": "正職",
-   "location": "台北",
-   "salaryMin": 140,
-   "salaryText": "年薪 140–220 萬（官網公布）",
-   "salaryVerified": true,
-   "experience": "沒寫年資；回測、因子研究、資料流程自動化或監控經驗加分",
-   "deadline": "未寫",
-   "url": "https://www.uccapital.com.tw/zh/experienceddetail?id=496",
-   "source": "Yourator→優式官網",
-   "grade": "⭐",
-   "foundDate": "2026-12-17",
-   "lastSeen": "2026-12-17",
-   "id": "uccapital-496"
   },
   {
    "company": "Amazon (AWS)",
@@ -270,7 +253,7 @@
    "source": "LinkedIn→Amazon 官網",
    "grade": "⭐",
    "foundDate": "2026-12-16",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-19",
    "id": "amazon-10615628"
   },
   {
@@ -287,7 +270,7 @@
    "source": "LinkedIn→Cadence 官網",
    "grade": "⭐",
    "foundDate": "2026-12-16",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-19",
    "id": "cadence-r57519"
   },
   {
@@ -372,7 +355,7 @@
    "source": "LinkedIn→華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-16",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-19",
    "id": "winbond-1371705066"
   },
   {
@@ -389,7 +372,7 @@
    "source": "聯發科官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-19",
    "id": "mediatek-mtk120250730001"
   },
   {
@@ -406,7 +389,7 @@
    "source": "聯發科官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-19",
    "id": "mediatek-mtk120260506014"
   },
   {
@@ -422,7 +405,7 @@
    "source": "瑞昱官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-19",
    "id": "realtek-1412"
   },
   {
@@ -438,7 +421,7 @@
    "source": "瑞昱官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-19",
    "id": "realtek-1598"
   },
   {
@@ -557,7 +540,7 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-19",
    "id": "winbond-1366774466"
   },
   {
@@ -574,13 +557,13 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-19",
    "id": "winbond-1367416566"
   }
  ],
  "scan": {
-  "date": "2026-12-18",
-  "time": "09:56",
-  "newCount": 7
+  "date": "2026-12-19",
+  "time": "11:30",
+  "newCount": 2
  }
 }
