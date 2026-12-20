@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19 11:24",
- "count": 33,
+ "updated": "2026-12-20 08:43",
+ "count": 32,
  "jobs": [
   {
    "company": "micro1",
@@ -16,7 +16,7 @@
    "source": "micro1 官網職缺 API",
    "grade": "⭐⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-20",
    "id": "micro1-7fc07dfa"
   },
   {
@@ -134,7 +134,7 @@
    "source": "Alignerr 官網職缺頁",
    "grade": "⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-20",
    "id": "alignerr-3dbb99f3"
   },
   {
@@ -151,7 +151,7 @@
    "source": "Mercor 官網職缺清單",
    "grade": "⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-20",
    "id": "mercor-aaabokmjisiywqm6kqfctp1w"
   },
   {
@@ -168,25 +168,8 @@
    "source": "Mercor 官網職缺清單",
    "grade": "⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-20",
    "id": "mercor-aaabokop6g9zuju9ldnbcqs7"
-  },
-  {
-   "company": "micro1",
-   "title": "Simulation Engineer, Physics Calibration & Sim-to-Real Validation",
-   "type": "遠端約聘",
-   "location": "遠端（官網適用國家含台灣、西班牙）",
-   "salaryMin": 199,
-   "salaryText": "US$30–100/hr；換算 US$1=NT$33.09（12/18）",
-   "salaryVerified": true,
-   "experience": "沒寫年數；偏好用過 Isaac Sim／Gazebo／MuJoCo／PyBullet、機器人背景、Python",
-   "deadline": "滾動（11/30 刊登）",
-   "url": "https://jobs.micro1.ai/post/49f8dcd8-ebf2-4608-a9c3-0b63b20e3df5",
-   "source": "micro1 官網職缺 API",
-   "grade": "⭐",
-   "foundDate": "2026-12-18",
-   "lastSeen": "2026-12-18",
-   "id": "micro1-49f8dcd8"
   },
   {
    "company": "micro1",
@@ -202,7 +185,7 @@
    "source": "micro1 官網職缺 API",
    "grade": "⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-20",
    "id": "micro1-5f4dd97e"
   },
   {
@@ -219,7 +202,7 @@
    "source": "micro1 官網職缺 API",
    "grade": "⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-20",
    "id": "micro1-bd135bc3"
   },
   {
@@ -438,7 +421,7 @@
    "source": "群暉官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-20",
    "id": "synology-hq0000084"
   },
   {
@@ -489,7 +472,7 @@
    "source": "台積官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-20",
    "id": "tsmc-5308"
   },
   {
@@ -506,7 +489,7 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-20",
    "id": "winbond-1365565266"
   },
   {
@@ -523,7 +506,7 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-20",
    "id": "winbond-1366341566"
   },
   {
@@ -562,8 +545,8 @@
   }
  ],
  "scan": {
-  "date": "2026-12-19",
-  "time": "11:30",
-  "newCount": 2
+  "date": "2026-12-20",
+  "time": "08:55",
+  "newCount": 0
  }
 }
