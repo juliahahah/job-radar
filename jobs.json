@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20 08:43",
- "count": 32,
+ "updated": "2026-12-21 10:05",
+ "count": 33,
  "jobs": [
   {
    "company": "micro1",
@@ -87,6 +87,23 @@
    "id": "tsmc-16026"
   },
   {
+   "company": "NVIDIA 輝達",
+   "title": "AI Computing Software Developer - New College Graduate 2027",
+   "type": "正職",
+   "location": "台北",
+   "salaryMin": 200,
+   "salaryText": "未公布；估計（NVIDIA 台灣新鮮人軟體職級，未查證）",
+   "salaryVerified": false,
+   "experience": "碩士以上（資工／電機／應數）；TensorRT-LLM 組要 Python＋PyTorch、懂 LLM 推論與 GPU 加速；Compiler 組要 C++",
+   "deadline": "未寫（11/10 刊登）",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/AI-Computing-Software-Developer---New-College-Graduate-2027_JR2029372",
+   "source": "NVIDIA 官網 Workday API",
+   "grade": "⭐",
+   "foundDate": "2026-12-21",
+   "lastSeen": "2026-12-21",
+   "id": "nvidia-jr2029372"
+  },
+  {
    "company": "Canonical (Ubuntu)",
    "title": "Junior Ubuntu Software Engineer",
    "type": "遠端正職",
@@ -100,7 +117,7 @@
    "source": "Canonical 官方 Greenhouse 職缺 API",
    "grade": "⭐",
    "foundDate": "2026-12-19",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-21",
    "id": "canonical-6707669"
   },
   {
@@ -117,7 +134,7 @@
    "source": "Canonical 官方 Greenhouse 職缺 API",
    "grade": "⭐",
    "foundDate": "2026-12-19",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-21",
    "id": "canonical-8456286"
   },
   {
@@ -219,7 +236,7 @@
    "source": "Yourator→AIFT 官網",
    "grade": "⭐",
    "foundDate": "2026-12-17",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-21",
    "id": "aift-5652688004"
   },
   {
@@ -236,7 +253,7 @@
    "source": "LinkedIn→Amazon 官網",
    "grade": "⭐",
    "foundDate": "2026-12-16",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-21",
    "id": "amazon-10615628"
   },
   {
@@ -253,7 +270,7 @@
    "source": "LinkedIn→Cadence 官網",
    "grade": "⭐",
    "foundDate": "2026-12-16",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-21",
    "id": "cadence-r57519"
   },
   {
@@ -355,7 +372,7 @@
    "source": "聯發科官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-21",
    "id": "mediatek-mtk120250730001"
   },
   {
@@ -372,7 +389,7 @@
    "source": "聯發科官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-21",
    "id": "mediatek-mtk120260506014"
   },
   {
@@ -523,7 +540,7 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-21",
    "id": "winbond-1366774466"
   },
   {
@@ -545,8 +562,8 @@
   }
  ],
  "scan": {
-  "date": "2026-12-20",
-  "time": "08:55",
-  "newCount": 0
+  "date": "2026-12-21",
+  "time": "10:10",
+  "newCount": 1
  }
 }
