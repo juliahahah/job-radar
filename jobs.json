@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 10:05",
+ "updated": "2026-12-22 09:57",
  "count": 33,
  "jobs": [
   {
@@ -355,7 +355,7 @@
    "source": "LinkedIn→華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-16",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-22",
    "id": "winbond-1371705066"
   },
   {
@@ -489,7 +489,7 @@
    "source": "台積官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-22",
    "id": "tsmc-5308"
   },
   {
@@ -506,7 +506,7 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-22",
    "id": "winbond-1365565266"
   },
   {
@@ -523,7 +523,7 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-22",
    "id": "winbond-1366341566"
   },
   {
@@ -557,13 +557,13 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-22",
    "id": "winbond-1367416566"
   }
  ],
  "scan": {
-  "date": "2026-12-21",
-  "time": "10:10",
-  "newCount": 1
+  "date": "2026-12-22",
+  "time": "10:25",
+  "newCount": 0
  }
 }
