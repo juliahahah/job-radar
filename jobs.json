@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-23 09:56",
- "count": 33,
+ "updated": "2026-12-24 10:04",
+ "count": 34,
  "jobs": [
+  {
+   "company": "MixerBox（易享科技）",
+   "title": "Engineer Trainee Program：Backend Engineer（人才培訓計劃，正職）",
+   "type": "正職",
+   "location": "台北公館（捷運共構大樓）",
+   "salaryMin": 156,
+   "salaryText": "月薪 13 萬起（官網與 104 都寫；× 12 個月 = 156 萬，獎金另計）",
+   "salaryVerified": true,
+   "experience": "不拘，無經驗可；大學／研究所畢，資工相關佳；看資料結構、演算法",
+   "deadline": "隨到隨審，額滿即止（104 自 2026/08 刊登至今）",
+   "url": "https://www.mixerbox.com/zh/careers/engineer-trainee/",
+   "source": "104（5d0gw）→MixerBox 官網",
+   "grade": "⭐⭐",
+   "foundDate": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "id": "mixerbox-backend-trainee"
+  },
   {
    "company": "micro1",
    "title": "Junior Machine Learning Engineer（AI 訓練專案）",
@@ -87,6 +104,23 @@
    "id": "tsmc-16026"
   },
   {
+   "company": "宏穩資本 Holdwin Capital",
+   "title": "機器學習工程師 Machine Learning Engineer (Quantitative Research)",
+   "type": "正職",
+   "location": "台北信義",
+   "salaryMin": 150,
+   "salaryText": "年薪 150–400 萬（104 公布）",
+   "salaryVerified": true,
+   "experience": "工作經歷不拘、大學以上；必備 LightGBM／XGBoost 實務、懂 Transformer 微調、時間序列、回測指標",
+   "deadline": "未寫（104 於 2026/12/23 更新）",
+   "url": "https://www.104.com.tw/job/924qj",
+   "source": "104（公司自刊；官網 holdwin.com.tw 已確認公司）",
+   "grade": "⭐",
+   "foundDate": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "id": "holdwin-ml-engineer-924qj"
+  },
+  {
    "company": "Binance 幣安",
    "title": "DevOps Engineer, Frontend (Fully Remote)",
    "type": "遠端正職",
@@ -120,23 +154,6 @@
    "id": "canonical-6707669"
   },
   {
-   "company": "Canonical (Ubuntu)",
-   "title": "Graduate Software Engineer, Open Source and Linux",
-   "type": "遠端正職",
-   "location": "全球在家（Home based - Worldwide，台灣可）",
-   "salaryMin": 150,
-   "salaryText": "未公布（依所在地定薪）；Canonical 台灣在 104 刊的經歷不拘 Python Engineer（汐止）寫年薪 150 萬起，估計",
-   "salaryVerified": false,
-   "experience": "2026、2027 年畢業生；看重高中與大學成績表現，會問排名",
-   "deadline": "滾動（12/18 更新）",
-   "url": "https://job-boards.greenhouse.io/canonical/jobs/8456286",
-   "source": "Canonical 官方 Greenhouse 職缺 API",
-   "grade": "⭐",
-   "foundDate": "2026-12-19",
-   "lastSeen": "2026-12-23",
-   "id": "canonical-8456286"
-  },
-  {
    "company": "Alignerr（Labelbox）",
    "title": "Technical Project Builder – AI-Assisted Development",
    "type": "遠端約聘",
@@ -150,7 +167,7 @@
    "source": "Alignerr 官網職缺頁",
    "grade": "⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "id": "alignerr-3dbb99f3"
   },
   {
@@ -167,7 +184,7 @@
    "source": "Mercor 官網職缺清單",
    "grade": "⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-24",
    "id": "mercor-aaabokmjisiywqm6kqfctp1w"
   },
   {
@@ -184,7 +201,7 @@
    "source": "Mercor 官網職缺清單",
    "grade": "⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-24",
    "id": "mercor-aaabokop6g9zuju9ldnbcqs7"
   },
   {
@@ -269,7 +286,7 @@
    "source": "LinkedIn→Cadence 官網",
    "grade": "⭐",
    "foundDate": "2026-12-16",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-24",
    "id": "cadence-r57519"
   },
   {
@@ -354,7 +371,7 @@
    "source": "LinkedIn→華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-16",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-24",
    "id": "winbond-1371705066"
   },
   {
@@ -371,7 +388,7 @@
    "source": "聯發科官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-24",
    "id": "mediatek-mtk120250730001"
   },
   {
@@ -388,7 +405,7 @@
    "source": "聯發科官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-24",
    "id": "mediatek-mtk120260506014"
   },
   {
@@ -488,7 +505,7 @@
    "source": "台積官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-24",
    "id": "tsmc-5308"
   },
   {
@@ -522,7 +539,7 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-24",
    "id": "winbond-1366341566"
   },
   {
@@ -556,13 +573,13 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-24",
    "id": "winbond-1367416566"
   }
  ],
  "scan": {
-  "date": "2026-12-23",
-  "time": "10:15",
-  "newCount": 1
+  "date": "2026-12-24",
+  "time": "10:25",
+  "newCount": 2
  }
 }
