@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 10:19",
+ "updated": "2026-12-27 09:08",
  "count": 42,
  "jobs": [
   {
@@ -16,7 +16,7 @@
    "source": "104（5d0gw）→MixerBox 官網",
    "grade": "⭐⭐",
    "foundDate": "2026-12-24",
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-27",
    "id": "mixerbox-backend-trainee"
   },
   {
@@ -420,7 +420,7 @@
    "source": "LinkedIn→Cadence 官網",
    "grade": "⭐",
    "foundDate": "2026-12-16",
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-27",
    "id": "cadence-r57519"
   },
   {
@@ -505,7 +505,7 @@
    "source": "LinkedIn→華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-16",
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-27",
    "id": "winbond-1371705066"
   },
   {
@@ -522,7 +522,7 @@
    "source": "聯發科官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-27",
    "id": "mediatek-mtk120250730001"
   },
   {
@@ -539,7 +539,7 @@
    "source": "聯發科官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-27",
    "id": "mediatek-mtk120260506014"
   },
   {
@@ -555,7 +555,7 @@
    "source": "瑞昱官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-27",
    "id": "realtek-1412"
   },
   {
@@ -571,7 +571,7 @@
    "source": "瑞昱官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-27",
    "id": "realtek-1598"
   },
   {
@@ -588,7 +588,7 @@
    "source": "群暉官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-27",
    "id": "synology-hq0000084"
   },
   {
@@ -639,7 +639,7 @@
    "source": "台積官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-27",
    "id": "tsmc-5308"
   },
   {
@@ -673,7 +673,7 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-27",
    "id": "winbond-1366341566"
   },
   {
@@ -707,13 +707,13 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-27",
    "id": "winbond-1367416566"
   }
  ],
  "scan": {
-  "date": "2026-12-25",
-  "time": "10:45",
-  "newCount": 8
+  "date": "2026-12-27",
+  "time": "09:20",
+  "newCount": 0
  }
 }
