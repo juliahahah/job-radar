@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 11:00",
- "count": 41,
+ "updated": "2026-12-30 11:24",
+ "count": 42,
  "jobs": [
   {
    "company": "MixerBox（易享科技）",
@@ -102,6 +102,23 @@
    "foundDate": "2026-12-15",
    "lastSeen": "2026-12-16",
    "id": "tsmc-16026"
+  },
+  {
+   "company": "Binance 幣安",
+   "title": "Algorithm Engineer（內容搜尋推薦）",
+   "type": "遠端正職",
+   "location": "遠端優先（可在台灣、香港、日本、新加坡）",
+   "salaryMin": 186,
+   "salaryText": "未公布；levels.fyi 幣安 2.1 級約 NT$186 萬，但最低 1.1 級約 99.6 萬，落在哪一級不確定",
+   "salaryVerified": false,
+   "experience": "碩士以上（ML／CV／資工）；至少 1 年相關業界經驗；頂會論文加分",
+   "deadline": "未寫",
+   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5025513101",
+   "source": "Binance Greenhouse",
+   "grade": "⭐",
+   "foundDate": "2026-12-30",
+   "lastSeen": "2026-12-30",
+   "id": "binance-5025513101"
   },
   {
    "company": "WorldQuant 美商世坤",
@@ -486,7 +503,7 @@
    "source": "LinkedIn→華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-16",
-   "lastSeen": "2026-12-27",
+   "lastSeen": "2026-12-30",
    "id": "winbond-1371705066"
   },
   {
@@ -654,7 +671,7 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-27",
+   "lastSeen": "2026-12-30",
    "id": "winbond-1366341566"
   },
   {
@@ -688,13 +705,13 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-27",
+   "lastSeen": "2026-12-30",
    "id": "winbond-1367416566"
   }
  ],
  "scan": {
   "date": "2026-12-30",
   "time": "11:00",
-  "newCount": 2
+  "newCount": 3
  }
 }
