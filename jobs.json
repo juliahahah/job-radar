@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27 09:08",
- "count": 42,
+ "updated": "2026-12-30 11:00",
+ "count": 41,
  "jobs": [
   {
    "company": "MixerBox（易享科技）",
@@ -16,7 +16,7 @@
    "source": "104（5d0gw）→MixerBox 官網",
    "grade": "⭐⭐",
    "foundDate": "2026-12-24",
-   "lastSeen": "2026-12-27",
+   "lastSeen": "2026-12-30",
    "id": "mixerbox-backend-trainee"
   },
   {
@@ -104,6 +104,38 @@
    "id": "tsmc-16026"
   },
   {
+   "company": "WorldQuant 美商世坤",
+   "title": "Quantitative Researcher",
+   "type": "正職",
+   "location": "台北",
+   "salaryText": "未公布，也沒查到台灣數字；levels.fyi 全公司中位數約 US$112.5K（全球、各職類，僅供參考）",
+   "salaryVerified": false,
+   "experience": "沒寫年資，寫明不需金融經驗；資工、數學、物理、電機等學士到博士，成績好；C++ 和 Python，英文溝通",
+   "deadline": "未寫（2023 年刊登，常態缺）",
+   "url": "https://job-boards.greenhouse.io/worldquant/jobs/4069484006",
+   "source": "LinkedIn→WorldQuant 官網",
+   "grade": "⭐",
+   "foundDate": "2026-12-30",
+   "lastSeen": "2026-12-30",
+   "id": "worldquant-4069484006"
+  },
+  {
+   "company": "WorldQuant 美商世坤",
+   "title": "Data Scientist",
+   "type": "正職",
+   "location": "台北",
+   "salaryText": "未公布，也沒查到台灣數字；levels.fyi 資料科學家中位數約 US$77.6K（2025-12，未標地點，僅供參考）",
+   "salaryVerified": false,
+   "experience": "沒寫年資；資工、電機等碩士以上，成績好；機器學習／深度學習、C++ 和 Python 都要熟，英文溝通",
+   "deadline": "未寫（2023 年刊登，常態缺）",
+   "url": "https://job-boards.greenhouse.io/worldquant/jobs/4069485006",
+   "source": "LinkedIn→WorldQuant 官網",
+   "grade": "⭐",
+   "foundDate": "2026-12-30",
+   "lastSeen": "2026-12-30",
+   "id": "worldquant-4069485006"
+  },
+  {
    "company": "Alignerr（Labelbox）",
    "title": "Software Engineer - Backend",
    "type": "遠端約聘",
@@ -116,7 +148,7 @@
    "source": "Alignerr 官網職缺頁",
    "grade": "⭐",
    "foundDate": "2026-12-25",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-30",
    "id": "alignerr-d4e72406"
   },
   {
@@ -132,7 +164,7 @@
    "source": "Alignerr 官網職缺頁",
    "grade": "⭐",
    "foundDate": "2026-12-25",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-30",
    "id": "alignerr-ed4dd323"
   },
   {
@@ -149,7 +181,7 @@
    "source": "Canonical 官方 Greenhouse 職缺 API",
    "grade": "⭐",
    "foundDate": "2026-12-25",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-30",
    "id": "canonical-5370815"
   },
   {
@@ -166,42 +198,8 @@
    "source": "Mercor 官網職缺清單",
    "grade": "⭐",
    "foundDate": "2026-12-25",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-30",
    "id": "mercor-aaabnhwmotmnjkvksdzk5yz0"
-  },
-  {
-   "company": "Mercor",
-   "title": "Recursive Self-Improvement (ML / RL Research Eng)",
-   "type": "遠端約聘",
-   "location": "遠端（沒設國家限制）",
-   "salaryMin": 265,
-   "salaryText": "US$40–140/hr；換算 US$1=NT$33.09（12/18）",
-   "salaryVerified": true,
-   "experience": "ML/RL 研究工程經驗；資工或 ML 碩士在學或剛畢業可",
-   "deadline": "滾動（11/20 刊登）",
-   "url": "https://work.mercor.com/jobs/list_AAABofcbjmitKQUACNFDIrEv",
-   "source": "Mercor 官網職缺清單",
-   "grade": "⭐",
-   "foundDate": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "id": "mercor-aaabofcbjmitkquacnfdirev"
-  },
-  {
-   "company": "Mercor",
-   "title": "Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra)",
-   "type": "遠端約聘",
-   "location": "遠端（沒設國家限制）",
-   "salaryMin": 265,
-   "salaryText": "US$40–140/hr；換算 US$1=NT$33.09（12/18）",
-   "salaryVerified": true,
-   "experience": "會寫程式、熟開發工具；碩士在學或剛畢業可",
-   "deadline": "滾動（11/20 刊登）",
-   "url": "https://work.mercor.com/jobs/list_AAABofcib7nDRu3y2XdFEZNw",
-   "source": "Mercor 官網職缺清單",
-   "grade": "⭐",
-   "foundDate": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "id": "mercor-aaabofcib7ndru3y2xdfeznw"
   },
   {
    "company": "micro1",
@@ -217,25 +215,8 @@
    "source": "micro1 官網職缺 API",
    "grade": "⭐",
    "foundDate": "2026-12-25",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-30",
    "id": "micro1-1f738cfe"
-  },
-  {
-   "company": "micro1",
-   "title": "Software Developer（Claude 工作流程評測）",
-   "type": "遠端約聘",
-   "location": "遠端（官網沒列國家限制）",
-   "salaryMin": 430,
-   "salaryText": "US$65–120/hr，臨時有案才做，不保證案量；換算 US$1=NT$33.09（12/18）",
-   "salaryVerified": true,
-   "experience": "資工相關學士以上、有寫程式經驗；1 年以上開發經驗為加分",
-   "deadline": "滾動（12/11 刊登）",
-   "url": "https://jobs.micro1.ai/post/52aa43d8-136f-49e9-878b-8d2c0294cfbd",
-   "source": "micro1 官網職缺 API",
-   "grade": "⭐",
-   "foundDate": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "id": "micro1-52aa43d8"
   },
   {
    "company": "宏穩資本 Holdwin Capital",
@@ -284,7 +265,7 @@
    "source": "Canonical 官方 Greenhouse 職缺 API",
    "grade": "⭐",
    "foundDate": "2026-12-19",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-30",
    "id": "canonical-6707669"
   },
   {
@@ -301,7 +282,7 @@
    "source": "Alignerr 官網職缺頁",
    "grade": "⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-30",
    "id": "alignerr-3dbb99f3"
   },
   {
@@ -318,7 +299,7 @@
    "source": "Mercor 官網職缺清單",
    "grade": "⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-30",
    "id": "mercor-aaabokmjisiywqm6kqfctp1w"
   },
   {
@@ -335,7 +316,7 @@
    "source": "Mercor 官網職缺清單",
    "grade": "⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-30",
    "id": "mercor-aaabokop6g9zuju9ldnbcqs7"
   },
   {
@@ -352,7 +333,7 @@
    "source": "micro1 官網職缺 API",
    "grade": "⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-30",
    "id": "micro1-5f4dd97e"
   },
   {
@@ -369,7 +350,7 @@
    "source": "micro1 官網職缺 API",
    "grade": "⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-30",
    "id": "micro1-bd135bc3"
   },
   {
@@ -712,8 +693,8 @@
   }
  ],
  "scan": {
-  "date": "2026-12-27",
-  "time": "09:20",
-  "newCount": 0
+  "date": "2026-12-30",
+  "time": "11:00",
+  "newCount": 2
  }
 }
