@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 11:24",
- "count": 42,
+ "updated": "2026-12-31 10:08",
+ "count": 43,
  "jobs": [
   {
    "company": "MixerBox（易享科技）",
@@ -102,6 +102,22 @@
    "foundDate": "2026-12-15",
    "lastSeen": "2026-12-16",
    "id": "tsmc-16026"
+  },
+  {
+   "company": "慧景科技 thingnario",
+   "title": "物聯網資料工程師 AIoT Data Engineer (hybrid)",
+   "type": "正職",
+   "location": "台北（hybrid）",
+   "salaryMin": 140,
+   "salaryText": "年薪 NT$140–200 萬",
+   "salaryVerified": true,
+   "experience": "未寫年資；要求當過 Infra／Platform／Data Engineer，負責過跨團隊資料流基礎設施",
+   "url": "https://thingnario.teamdoor.io/s/OBTc545V",
+   "source": "Yourator",
+   "grade": "⭐",
+   "foundDate": "2026-12-31",
+   "lastSeen": "2026-12-31",
+   "id": "thingnario-obtc545v"
   },
   {
    "company": "Binance 幣安",
@@ -299,7 +315,7 @@
    "source": "Alignerr 官網職缺頁",
    "grade": "⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2026-12-30",
+   "lastSeen": "2026-12-31",
    "id": "alignerr-3dbb99f3"
   },
   {
@@ -418,7 +434,7 @@
    "source": "LinkedIn→Cadence 官網",
    "grade": "⭐",
    "foundDate": "2026-12-16",
-   "lastSeen": "2026-12-27",
+   "lastSeen": "2026-12-31",
    "id": "cadence-r57519"
   },
   {
@@ -503,7 +519,7 @@
    "source": "LinkedIn→華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-16",
-   "lastSeen": "2026-12-30",
+   "lastSeen": "2026-12-31",
    "id": "winbond-1371705066"
   },
   {
@@ -520,7 +536,7 @@
    "source": "聯發科官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-27",
+   "lastSeen": "2026-12-31",
    "id": "mediatek-mtk120250730001"
   },
   {
@@ -537,7 +553,7 @@
    "source": "聯發科官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-27",
+   "lastSeen": "2026-12-31",
    "id": "mediatek-mtk120260506014"
   },
   {
@@ -553,7 +569,7 @@
    "source": "瑞昱官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-27",
+   "lastSeen": "2026-12-31",
    "id": "realtek-1412"
   },
   {
@@ -569,7 +585,7 @@
    "source": "瑞昱官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-27",
+   "lastSeen": "2026-12-31",
    "id": "realtek-1598"
   },
   {
@@ -586,7 +602,7 @@
    "source": "群暉官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-27",
+   "lastSeen": "2026-12-31",
    "id": "synology-hq0000084"
   },
   {
@@ -671,7 +687,7 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-30",
+   "lastSeen": "2026-12-31",
    "id": "winbond-1366341566"
   },
   {
@@ -705,13 +721,13 @@
    "source": "華邦官網",
    "grade": "⭐",
    "foundDate": "2026-12-15",
-   "lastSeen": "2026-12-30",
+   "lastSeen": "2026-12-31",
    "id": "winbond-1367416566"
   }
  ],
  "scan": {
-  "date": "2026-12-30",
-  "time": "11:00",
-  "newCount": 3
+  "date": "2026-12-31",
+  "time": "10:15",
+  "newCount": 1
  }
 }
