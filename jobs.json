@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 16:59",
- "count": 44,
+ "updated": "2027-01-02 11:02",
+ "count": 47,
  "jobs": [
   {
    "company": "MixerBox（易享科技）",
@@ -105,6 +105,57 @@
   },
   {
    "company": "Canonical (Ubuntu)",
+   "title": "Ubuntu Security Engineer",
+   "type": "遠端正職",
+   "location": "全球在家（Home based - Worldwide）",
+   "salaryMin": 150,
+   "salaryText": "未公布（依所在地定薪）；Canonical 台灣在 104 刊的經歷不拘 Python Engineer 寫年薪 150 萬起，估計",
+   "salaryVerified": false,
+   "experience": "官網寫各年資都收（Graduate 到 Senior）；分析並修補開源套件漏洞",
+   "deadline": "常態缺（未寫截止日）",
+   "url": "https://job-boards.greenhouse.io/canonical/jobs/2925180",
+   "source": "Canonical 官方 Greenhouse 職缺 API",
+   "grade": "⭐",
+   "foundDate": "2027-01-02",
+   "lastSeen": "2027-01-02",
+   "id": "canonical-2925180"
+  },
+  {
+   "company": "Canonical (Ubuntu)",
+   "title": "Linux Kernel Engineer",
+   "type": "遠端正職",
+   "location": "全球在家（Home based - Worldwide）",
+   "salaryMin": 150,
+   "salaryText": "未公布（依所在地定薪）；Canonical 台灣在 104 刊的經歷不拘 Python Engineer 寫年薪 150 萬起，估計",
+   "salaryVerified": false,
+   "experience": "通用投遞管道，官網寫從應屆畢業到資深都收；要成績優異、軟體工程底子",
+   "deadline": "常態缺（未寫截止日）",
+   "url": "https://job-boards.greenhouse.io/canonical/jobs/5151903",
+   "source": "Canonical 官方 Greenhouse 職缺 API",
+   "grade": "⭐",
+   "foundDate": "2027-01-02",
+   "lastSeen": "2027-01-02",
+   "id": "canonical-5151903"
+  },
+  {
+   "company": "Canonical (Ubuntu)",
+   "title": "Software Engineer - Python - Container Images",
+   "type": "遠端正職",
+   "location": "全球在家（職缺板列 APAC／Americas／EMEA；內文寫 EMEA）",
+   "salaryMin": 150,
+   "salaryText": "未公布（依所在地定薪）；Canonical 台灣在 104 刊的經歷不拘 Python Engineer 寫年薪 150 萬起，估計",
+   "salaryVerified": false,
+   "experience": "官網寫 Graduate 到中高階；Python、容器映像、CI/CD",
+   "deadline": "常態缺（未寫截止日）",
+   "url": "https://job-boards.greenhouse.io/canonical/jobs/6222476",
+   "source": "Canonical 官方 Greenhouse 職缺 API",
+   "grade": "⭐",
+   "foundDate": "2027-01-02",
+   "lastSeen": "2027-01-02",
+   "id": "canonical-6222476"
+  },
+  {
+   "company": "Canonical (Ubuntu)",
    "title": "Software Engineer - Secure Container Images",
    "type": "遠端正職",
    "location": "全球在家（Home Based - APAC／Americas／EMEA）",
@@ -117,7 +168,7 @@
    "source": "Canonical 官方 Greenhouse 職缺 API",
    "grade": "⭐",
    "foundDate": "2027-01-01",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "id": "canonical-8130859"
   },
   {
@@ -150,7 +201,7 @@
    "source": "Binance Greenhouse",
    "grade": "⭐",
    "foundDate": "2026-12-30",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "id": "binance-5025513101"
   },
   {
@@ -198,7 +249,7 @@
    "source": "Alignerr 官網職缺頁",
    "grade": "⭐",
    "foundDate": "2026-12-25",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "id": "alignerr-d4e72406"
   },
   {
@@ -214,7 +265,7 @@
    "source": "Alignerr 官網職缺頁",
    "grade": "⭐",
    "foundDate": "2026-12-25",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "id": "alignerr-ed4dd323"
   },
   {
@@ -231,7 +282,7 @@
    "source": "Canonical 官方 Greenhouse 職缺 API",
    "grade": "⭐",
    "foundDate": "2026-12-25",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "id": "canonical-5370815"
   },
   {
@@ -265,7 +316,7 @@
    "source": "micro1 官網職缺 API",
    "grade": "⭐",
    "foundDate": "2026-12-25",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "id": "micro1-1f738cfe"
   },
   {
@@ -315,7 +366,7 @@
    "source": "Canonical 官方 Greenhouse 職缺 API",
    "grade": "⭐",
    "foundDate": "2026-12-19",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "id": "canonical-6707669"
   },
   {
@@ -332,7 +383,7 @@
    "source": "Alignerr 官網職缺頁",
    "grade": "⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "id": "alignerr-3dbb99f3"
   },
   {
@@ -383,7 +434,7 @@
    "source": "micro1 官網職缺 API",
    "grade": "⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "id": "micro1-5f4dd97e"
   },
   {
@@ -400,7 +451,7 @@
    "source": "micro1 官網職缺 API",
    "grade": "⭐",
    "foundDate": "2026-12-18",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "id": "micro1-bd135bc3"
   },
   {
@@ -743,8 +794,8 @@
   }
  ],
  "scan": {
-  "date": "2027-01-01",
-  "time": "17:05",
-  "newCount": 1
+  "date": "2027-01-02",
+  "time": "11:15",
+  "newCount": 3
  }
 }
